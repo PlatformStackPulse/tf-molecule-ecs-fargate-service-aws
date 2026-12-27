@@ -25,7 +25,7 @@ Production-ready ECS Fargate service on AWS — provisions the cluster, task def
 
 ```hcl
 module "fargate_service" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-ecs-fargate-service-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-ecs-fargate-service-aws.git?ref=v1.2.2"
 
   namespace = "eg"
   stage     = "prod"
